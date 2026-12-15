@@ -1,3 +1,9 @@
+gpgme1.0 (1.24.2-3deepin3) unstable; urgency=medium
+
+  * Bump version to 1.24.2-3deepin3
+
+ -- pengfeixx <913890897@qq.com>  Tue, 15 Dec 2026 15:32:24 +0800
+
 gpgme1.0 (1.24.2-3deepin2) unstable; urgency=medium
 
   * fix(cve): CVE-2026-129975 (unknown) - Fix a double free in the
